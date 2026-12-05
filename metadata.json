@@ -1,0 +1,8 @@
+{
+  "name": "AI-Powered Mock Interview System",
+  "description": "A comprehensive platform for realistic mock interview simulations with AI-generated questions and automated feedback.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
